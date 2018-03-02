@@ -4,6 +4,10 @@
 
 [Tigertronics follower code](https://github.com/team2053tigertronics/Robot2018/blob/master/Robot2018/src/Pathfinder/TestFollower.cpp)
 
+[Simbotics (1114) MP Follower](https://bitbucket.org/kaleb_dodd/simbot2017public/src/6489a074974b264a42cd1c6b8290d604532aaea7/src/org/simbotics/frc2017/auton/drive/Drive2dProfile.java?at=master&fileviewer=file-view-default)
+
+[Trajectory Follower - Team 868 from 254s code](https://github.com/frc868/2017-robot/blob/master/src/lib/trajectory/TrajectoryFollower.java)
+
 Just some quick notes on my research into motion profiling.  More work is necessary.  There are three main pieces to motion profiling:
 * Waypoint definition
 * Path Generation
