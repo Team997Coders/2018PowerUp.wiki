@@ -19,3 +19,5 @@ I now am at the point where I need to create a path follower on the robot and th
 
 3/11/18 - After Wilsonville
 path to a github repo with a follower implementation: [https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java](https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java)
+
+Chief Delphi post: [https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower](https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower)
