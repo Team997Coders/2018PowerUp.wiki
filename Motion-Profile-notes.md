@@ -16,3 +16,6 @@ Just some quick notes on my research into motion profiling.  More work is necess
 I have made progress on the first two items using code that I have found through research on Chief Delphi, github and detailed google searches.  I have a java application that can help to define/plan the waypoints and generate either a list of those waypoints, or a full list of the entire path as a CSV file to load into the robot and follow.  I also have a second process that allows me to create a java method with these waypoints and then generate the path list (a trajectory) on the robot.
 
 I now am at the point where I need to create a path follower on the robot and then tune the robot's response.
+
+3/11/18 - After Wilsonville
+path to a github repo with a follower implementation: [https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java](https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java)
