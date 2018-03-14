@@ -8,7 +8,8 @@
 
 [Trajectory Follower - Team 868 from 254s code](https://github.com/frc868/2017-robot/blob/master/src/lib/trajectory/TrajectoryFollower.java)
 
-[Waypoint and Trajectory Path Editor]  Close [this](git@github.com:unbun/Motion_Profile_Generator2018.git) repository and pull it into eclipse.  You can then launch the Gui2 application to allow you to edit and manipulate waypoints to build a path.
+[Waypoint and Trajectory Path Editor]
+Clone [this](git@github.com:unbun/Motion_Profile_Generator2018.git) repository and pull it into eclipse.  You can then launch the Gui2 application to allow you to edit and manipulate waypoints to build a path.
 
 Just some quick notes on my research into motion profiling.  More work is necessary.  There are three main pieces to motion profiling:
 * Waypoint definition
