@@ -7,7 +7,7 @@ These experiments are in order.  Since we are gathering data for the real robot,
 
 ***
 
-# 1. Experiment #1 - Calculating the Effective Wheel Diameter
+#Experiment #1 - Calculating the Effective Wheel Diameter
 Wheel diameter is a critical dimension to all the physical calculations.  It is critical that we get this number correct, however because of the action of friction,  carpet crush by tread, and wheel squash and other factors the effective wheel diameter, that which is accurate for our calculations, is different then the real measured diameter (4in in our case).
 
 This experiment involves our old friend practice bot and the taped distance track on the floor.  This can be completed in T-16 as available.  
@@ -35,7 +35,7 @@ Using this number, reverse the calculation for the wheel diameter.  Note that we
 
 _What is the Effective Wheel Diameter?_
 
-# 2. Experiment #2 - Voltage Ramp Tuning, Data Logging, and Brick Wall Acceleration
+#Experiment #2 - Voltage Ramp Tuning, Data Logging, and Brick Wall Acceleration
 This experiment will produce data that we will use for calculating a number of important Motion Profiling (MP) values.  It is also critical to helping to tune the robots voltage ramp and the gyro gain for driving straight.
 
 ## Step 1: Create/Verify the code.
@@ -88,7 +88,7 @@ Record the best value for ramp:
 
 Update the RobotMap to use this value.
 
-# Experiment 3: Drive to Distance
+#Experiment 3: Drive to Distance
 Now that we have wheel diameter, maximum speed, and Ramp rate we can tune our drive to distance a little better.
 
 ## Step 1: Update code to use newly characterized values.
