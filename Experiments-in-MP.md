@@ -124,5 +124,8 @@ This code WILL make the robot spin fast and could become unstable.  Take care an
 
 Record the TrackWidth: 
 
-# Experiment 5: Initial Motion Profile Learnings
+# Experiment 5: Robot stability
+How stable is the robot moving/stopping at various heights. We also need to tune robot deceleration as well.
+
+# Experiment 6: Initial Motion Profile Learnings
 Develop a straight line motion profile.  Drive forward 10ft and stop.
