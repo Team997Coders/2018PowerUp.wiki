@@ -15,7 +15,8 @@ This experiment involves our old friend practice bot and the taped distance trac
 ## Step 1:  
 Tape out a straight course 10 ft long.  Mark the distances as accurately as possible every foot starting at the front of the robot's bumpers.  Use a piece of wood (a panel like a 2ftx2ft piece of plywood, not a simple 2x4) and place it against the front of the bumpers as a guide to align the distance marks.  
 
-## Step 2: Add a button on the SmartDashboard for 'Reset Encoders'
+## Step 2: 
+Add a button on the SmartDashboard for 'Reset Encoders'
 
 ## Step 3: 
 Manually align the robot to the starting point and then reset the encoders.  Then, while leaving the robot disabled and noting the encoder tics (encoder distance) manually push the robot until the bumpers align with the wood held against the 5ft mark.  Record this distance.
@@ -33,4 +34,27 @@ _What is the Encoder Calibration Constant? (in tics/ft, tics/in, and tics/m)_
 Using this number, reverse the calculation for the wheel diameter.  Note that we KNOW that the encoder should give us 4096 tics/rev.  This should be a known hard number.  Therefore if we assume that number is fixed, PI of course is fixed and we have our measured tics/ft we should be able to calculate the effective wheel diameter!
 
 _What is the Effective Wheel Diameter?_
+
+# 2. Experiment #2 - Voltage Ramp Tuning, Data Logging, and Brick Wall Acceleration
+This experiment will produce data that we will use for calculating a number of important Motion Profiling (MP) values.  It is also critical to helping to tune the robots voltage ramp and the gyro gain for driving straight.
+
+## Step 1: Create/Verify the code.
+Write a new command that will be ran for autonomous, it can be an extension to the "drive straight" autonomous command that you have already, or new.  It is up to you.
+
+However, it should have the following characteristics:
+* Make sure it does NOT use the linear acceleration code that I wrote.  It should call the motor set function directly.
+* It should (initially) have no voltage ramp.  However make sure the parameter for the ramp time is configurable in RobotMap.  It would be ideal to be able to vary this number on the SmartDashboard directly.  This would eliminate having to edit and deploy the code for every value change.
+* It should accelerate as a 'brick wall'.  You should start with the robot stopped, delay for about 2 seconds, and then set both motors to drive forward at at least 60% power, go for a short time (like another 2seconds) and then stop.  
+* Include the code to use the gyro to correct for a straight path.  Don't worry too much about the value of gyro gain, we will tune it later in this experiment. 
+
+This code WILL go fast and far.  Please note safety protocols and have sufficient area to run the test.  If you are testing  the test ( :-) ) in T-16 reduce the speed and time to a safe value, however the final experiment should be done as fast and far as possible.
+
+## Step 2: Testing/Logging
+Run this code a couple of times.  Record your observations.  Pay particular attention to any perceived wheel slip.
+
+Review the logging code and how it is called in Robot.java.  Could it be modified to save to a flash drive?  Are we saving the correct parameters for our testing?  If we are not connected to the FMS, how many files should be generated?
+
+Now go into the logging code and make sure it is enabled.  Actually add a button to enable the logging to the SmartDashboard.  Run the experiment again.  Go into the web dashboard and (I believe) it is the second icon down on the left should allow you to access the file system.  Navigate to the path defined in the code for the log file and there should be a log generated from this last run.  Try to copy this file to the laptop.  You might have some permission issues in the copy.  Try to look this up on the internet (google is your friend) and see if you can get a solution.
+
+Pull this file (a CSV file which means the the Values in the file are Separated by Commas :-)) into either Excel or Google Sheets.   
 
