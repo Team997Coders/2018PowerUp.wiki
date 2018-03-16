@@ -1,4 +1,3 @@
-# Motion Profiling Notes
 ### by Floyd Moore
 
 I have been thinking about Motion Profiling for a while now and this year it is critical for a good performing autonomous robot.  If we can get this working well we WILL win matches.  I took some quick notes on my research into motion profiling.  More work is necessary.  There are three main pieces to motion profiling:
