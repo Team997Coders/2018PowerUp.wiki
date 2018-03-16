@@ -12,15 +12,18 @@ Wheel diameter is a critical dimension to all the physical calculations.  It is 
 
 This experiment involves our old friend practice bot and the taped distance track on the floor.  This can be completed in T-16 as available.  
 
-## Step 1:  Tape out a straight course 10 ft long.  Mark the distances as accurately as possible every foot starting at the front of the robot's bumpers.  Use a piece of wood (a panel like a 2ftx2ft piece of plywood, not a simple 2x4) and place it against the front of the bumpers as a guide to align the distance marks.  
+## Step 1:  
+Tape out a straight course 10 ft long.  Mark the distances as accurately as possible every foot starting at the front of the robot's bumpers.  Use a piece of wood (a panel like a 2ftx2ft piece of plywood, not a simple 2x4) and place it against the front of the bumpers as a guide to align the distance marks.  
 
 ## Step 2: Add a button on the SmartDashboard for 'Reset Encoders'
 
-## Step 3: Manually align the robot to the starting point and then reset the encoders.  Then, while leaving the robot disabled and noting the encoder tics (encoder distance) manually push the robot until the bumpers align with the wood held against the 5ft mark.  Record this distance.
+## Step 3: 
+Manually align the robot to the starting point and then reset the encoders.  Then, while leaving the robot disabled and noting the encoder tics (encoder distance) manually push the robot until the bumpers align with the wood held against the 5ft mark.  Record this distance.
 
 Please consider the robot like you would a manual knee mill in the shop with backlash in the table.  try to not overshoot the distance mark when moving the robot.  Going backwards could effect your measurements.
 
-## Step 4: Move the robot back to the start, reset and repeat the experiment at 2ft, 6ft, 8ft, and 10ft recording the distance at each point.
+## Step 4: 
+Move the robot back to the start, reset and repeat the experiment at 2ft, 6ft, 8ft, and 10ft recording the distance at each point.
 
 ## Analysis.
 Plot the know distance against these measurements and determine the slope of the line.  This slope should be the effective 'tics per ft'.  How does this number compare (in %) to the value you have currently in the RobotMap?
