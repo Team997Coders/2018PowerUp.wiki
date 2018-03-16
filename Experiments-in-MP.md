@@ -88,11 +88,41 @@ Record the best value for ramp:
 
 Update the RobotMap to use this value.
 
-# Experiment 3: Drive to Distance 
+# Experiment 3: Drive to Distance
+Now that we have wheel diameter, maximum speed, and Ramp rate we can tune our drive to distance a little better.
+
+## Step 1: Update code to use newly characterized values.
+Update the code to use our new wheel diameter and enable the ramp rate (until we get MP working).
+
+## Step 2: Test distance Accuracy.
+Set the code to drive a specified distance, try 10 ft., and record the accuracy of the final position and setpoint error.  How close do we get to the desired distance.  If we hold up the board again, how close do we get, how hard do we hit it?  How hard do we accelerate? Decelerate?
+
+Watch the P drive variables on the SmartDashboard.  See how the P error and pfactor values change.  How long do we run under full pid output (remember that we multiply this by the max speed, so it isn't necessarily full power)?  Pull the log file and look at the deceleration curve.  How steep is the deceleration at the end of the path?
+
+## Step 3: Tune the PID controls of the PDistance controller
+Again this is easier if the controls are on the SmartDashboard.  Control the P factor.  The larger this factor the faster the PID output gets to full output and the longer it hold this value.  If the output of the controller and the output curve is too steep reduce the factor until better performance if found.
+
+If the robot does not reach the final output don't just increase the K factor.  This will cause the robot to jerk badly at the end of the path.  We might have to extend this controller to use a full PID controller and tune the Ki (integral factor) to help make it to the end.
+
+Record the K factors:
+Do we need the full PID?
+
+Also be mindful of the final accuracy end point.  If you tune the controller well, then this maximum error can be fairly small.
 
 # Experiment 4: Effective Trackwidth (How wide is our robot?)
+When a skid-steer robot (this is the class of drivetrain that we use) tries to turn the wheels will always scrub some and lose some efficiency.  This yields the need to sometime increase the power applied to actually turn and makes the robot appear to be wider then it actually is physically.  Now if you use the physical track width for motion profiling and turn calculations it will be incorrect.  So we need to determine the effective track width. 
 
-# Experiment 5: Maximum Velocity and Acceleration
+There was some discussion and a paper on Chief Delphi on how to determine this, but lets work through it.
 
-# Experiment 6: Initial Motion Profile Learnings
+## Step 1: Get the FindTrackWidth code from the MotionProfile branch and pull it into the current branch.
+This code is fairly self-contained and just uses the standard drivetrain functions.  
+
+The explanation for this code is fairly simple.  We are going to have the robot spin in a tight circle (left power = -1 * right power) for 10 revolutions using the gyro to measure the rotations.  Before we start we will reset the encoders and measure the output of each side at the end of the spins and grab the actual rotation angle for the end.  If you compute the average encoder distance (one side will be positive and the other negative so we use the absolute value of the encoder counts).  Now since the encoders are measuring the distance the wheels traveled, we can calculate the circumference of the circle inscribed be the robot and then using the circle equation, the total number of rotations, and the effective wheel diameter we can calculate the effective diameter of that circle which would be the effective track width of the robot.
+
+## Step 2: Run the code
+This code WILL make the robot spin fast and could become unstable.  Take care and change the maximum speed for the spin to be safe.  Does the speed make a difference?  Record the distance traveled.  What was the actual number of rotations?  Review the result and mind the units.  Convert the value to feet and inches.
+
+Record the TrackWidth: 
+
+# Experiment 5: Initial Motion Profile Learnings
 Develop a straight line motion profile.  Drive forward 10ft and stop.
