@@ -35,7 +35,7 @@ Using this number, reverse the calculation for the wheel diameter.  Note that we
 
 _What is the Effective Wheel Diameter?_
 
-#Experiment #2 - Voltage Ramp Tuning, Data Logging, and Brick Wall Acceleration
+# Experiment #2 - Voltage Ramp Tuning, Data Logging, and Brick Wall Acceleration
 This experiment will produce data that we will use for calculating a number of important Motion Profiling (MP) values.  It is also critical to helping to tune the robots voltage ramp and the gyro gain for driving straight.
 
 ## Step 1: Create/Verify the code.
@@ -88,7 +88,7 @@ Record the best value for ramp:
 
 Update the RobotMap to use this value.
 
-#Experiment 3: Drive to Distance
+# Experiment 3: Drive to Distance
 Now that we have wheel diameter, maximum speed, and Ramp rate we can tune our drive to distance a little better.
 
 ## Step 1: Update code to use newly characterized values.
