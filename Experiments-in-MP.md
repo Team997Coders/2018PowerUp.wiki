@@ -78,10 +78,10 @@ Record our Max acceleration:
 
 During Motion Profiling the profile will set the speed and provide a ramp on its own.  However, during teleoperated period we need to let the TalonSRX handle the ramp directly.
 
-##Step 3: Fix the code
+## Step 3: Fix the code
 Make sure that the ramp mode on/off are separate controls.  This will allow us to switch it on/off for autonomous.  Also make sure that the ramp rate is set as a variable from RobotMap.  It will also be useful to be able to change this variable during testing.
 
-##Step 4: Understand the Robot's reaction to voltage ramp value
+## Step 4: Understand the Robot's reaction to voltage ramp value
 The input to the voltage ramp is in seconds from stop (v=0) to full voltage (v=12).  If we use our brick wall test we should easily see the voltage ramp and see its behavior.  Step through different setting for the ramp rate and note the behavior.  Try to calculate the best value that gives us a fast acceleration but not too fast (make sure it doesn't jump).
 
 Record the best value for ramp:
