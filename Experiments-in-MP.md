@@ -54,16 +54,45 @@ Run this code a couple of times.  Record your observations.  Pay particular atte
 
 When you run this experiment keep an eye on the velocity readings on the SmartDashboard.  You might even want to set it to graph so that you can see the shape of the curve.  Record the maximum speed.  Is this reasonable?  What are the units?
 
+This is called a 'brick wall' experiment because we are trying to understand the system response to a step input.  Using this data we can evaluate velocity, acceleration and tuning of the voltage ramp. 
+
 ### Logging.  Review the logging code and how it is called in Robot.java.  Could it be modified to save to a flash drive?  Are we saving the correct parameters for our testing?  If we are not connected to the FMS, how many files should be generated?
 
 Now go into the logging code and make sure it is enabled.  Actually add a button to enable the logging to the SmartDashboard.  Run the experiment again.  Go into the web dashboard and (I believe) it is the second icon down on the left should allow you to access the file system.  Navigate to the path defined in the code for the log file and there should be a log generated from this last run.  Try to copy this file to the laptop.  You might have some permission issues in the copy.  Try to look this up on the internet (google is your friend) and see if you can get a solution.
 
 Pull this file (a CSV file which means the the Values in the file are Separated by Commas :-)) into either Excel or Google Sheets.
 
-We will be using this file for a number of the remaining experiments.  Keep it open.  Run this test multiple times and see if we save multiple files or have only one.  Also see if we can save the log from 3 different runs.  
+We will be using this file for a number of the remaining experiments.  Keep it open.  Run this test multiple times and see if we save multiple files or have only one.  Also see if we can save the log from 3 different runs.
+
+### Maximum Effective Velocity:
+If you run the brick wall code and track the velocity reached in the free running portion of the code you can understand the maximum velocity and the headroom available for motion profiling.  If possible run this experiment at at least three different motor settings and determine the steady-state velocity due to input settings.  If you have enough room in the library to run a long distance, try to run this at full speed.  This should slip quite a bit.
+
+Record our maximum velocity:
+
+### Acceleration:
+Look at the slope of the velocity curve at the beginning of the program.  This curve is our acceleration and for higher values of input power you can get a good estimate of the maximum acceleration.
+
+Record our Max acceleration:
+
+### Drivetrain Ramp Tuning:
+
+During Motion Profiling the profile will set the speed and provide a ramp on its own.  However, during teleoperated period we need to let the TalonSRX handle the ramp directly.
+
+##Step 3: Fix the code
+Make sure that the ramp mode on/off are separate controls.  This will allow us to switch it on/off for autonomous.  Also make sure that the ramp rate is set as a variable from RobotMap.  It will also be useful to be able to change this variable during testing.
+
+##Step 4: Understand the Robot's reaction to voltage ramp value
+The input to the voltage ramp is in seconds from stop (v=0) to full voltage (v=12).  If we use our brick wall test we should easily see the voltage ramp and see its behavior.  Step through different setting for the ramp rate and note the behavior.  Try to calculate the best value that gives us a fast acceleration but not too fast (make sure it doesn't jump).
+
+Record the best value for ramp:
+
+Update the RobotMap to use this value.
 
 # Experiment 3: Drive to Distance 
 
 # Experiment 4: Effective Trackwidth (How wide is our robot?)
 
 # Experiment 5: Maximum Velocity and Acceleration
+
+# Experiment 6: Initial Motion Profile Learnings
+Develop a straight line motion profile.  Drive forward 10ft and stop.
