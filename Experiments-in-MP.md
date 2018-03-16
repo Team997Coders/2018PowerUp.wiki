@@ -52,9 +52,18 @@ This code WILL go fast and far.  Please note safety protocols and have sufficien
 ## Step 2: Testing/Logging
 Run this code a couple of times.  Record your observations.  Pay particular attention to any perceived wheel slip.
 
-Review the logging code and how it is called in Robot.java.  Could it be modified to save to a flash drive?  Are we saving the correct parameters for our testing?  If we are not connected to the FMS, how many files should be generated?
+When you run this experiment keep an eye on the velocity readings on the SmartDashboard.  You might even want to set it to graph so that you can see the shape of the curve.  Record the maximum speed.  Is this reasonable?  What are the units?
+
+### Logging.  Review the logging code and how it is called in Robot.java.  Could it be modified to save to a flash drive?  Are we saving the correct parameters for our testing?  If we are not connected to the FMS, how many files should be generated?
 
 Now go into the logging code and make sure it is enabled.  Actually add a button to enable the logging to the SmartDashboard.  Run the experiment again.  Go into the web dashboard and (I believe) it is the second icon down on the left should allow you to access the file system.  Navigate to the path defined in the code for the log file and there should be a log generated from this last run.  Try to copy this file to the laptop.  You might have some permission issues in the copy.  Try to look this up on the internet (google is your friend) and see if you can get a solution.
 
-Pull this file (a CSV file which means the the Values in the file are Separated by Commas :-)) into either Excel or Google Sheets.   
+Pull this file (a CSV file which means the the Values in the file are Separated by Commas :-)) into either Excel or Google Sheets.
 
+We will be using this file for a number of the remaining experiments.  Keep it open.  Run this test multiple times and see if we save multiple files or have only one.  Also see if we can save the log from 3 different runs.  
+
+# Experiment 3: Drive to Distance 
+
+# Experiment 4: Effective Trackwidth (How wide is our robot?)
+
+# Experiment 5: Maximum Velocity and Acceleration
