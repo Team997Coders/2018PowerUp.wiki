@@ -7,7 +7,7 @@ These experiments are in order.  Since we are gathering data for the real robot,
 
 ***
 
-#Experiment #1 - Calculating the Effective Wheel Diameter
+# Experiment #1 - Calculating the Effective Wheel Diameter
 Wheel diameter is a critical dimension to all the physical calculations.  It is critical that we get this number correct, however because of the action of friction,  carpet crush by tread, and wheel squash and other factors the effective wheel diameter, that which is accurate for our calculations, is different then the real measured diameter (4in in our case).
 
 This experiment involves our old friend practice bot and the taped distance track on the floor.  This can be completed in T-16 as available.  
