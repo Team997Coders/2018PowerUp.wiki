@@ -26,9 +26,11 @@ I have made progress on the first two items using code that I have found through
 I now am at the point where I need to create a path follower on the robot and then tune the robot's response.
 
 3/11/18 - After Wilsonville
-path to a github repo with a follower implementation: [https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java](https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java)
+path to a github repo with a follower implementation:[https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java](https://github.com/frc2609/PRESEASON2018MotionProfile/blob/master/src/org/usfirst/frc/team2609/robot/subsystems/Drivetrain.java)
 
-Chief Delphi post: [https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower](https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower)
+* Chief Delphi post: [https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower](https://www.chiefdelphi.com/forums/showthread.php?t=161828&highlight=Pathfinder+follower)
 
-Link to 2017 code from [Team 2791](https://github.com/unbun/Robot_2017-With-Trajectory/blob/master/src/org/usfirst/frc/team2791/robot/commands/FollowPath.java) that implements the 254 follower.  While not the same as the pathfinder code, it is an example of the structure of the follower command.
+* Link to 2017 code from [Team 2791](https://github.com/unbun/Robot_2017-With-Trajectory/blob/master/src/org/usfirst/frc/team2791/robot/commands/FollowPath.java) that implements the 254 follower.  While not the same as the pathfinder code, it is an example of the structure of the follower command.
+
+* [https://github.com/codeNinjaDev/FRC-2018/blob/master/src/org/usfirst/frc/team3997/robot/auto/AutoRoutineRunner.java](https://github.com/codeNinjaDev/FRC-2018/blob/master/src/org/usfirst/frc/team3997/robot/auto/AutoRoutineRunner.java)
 
